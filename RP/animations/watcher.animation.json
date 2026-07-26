@@ -534,14 +534,9 @@
 			"loop": true,
 			"bones": {
 				"head": {
-					"rotation": [
-						"math.sin(query.life_time*135)*5",
-						"math.sin(query.life_time*180)*25",
-						0
-					],
 					"position": [
-						"math.sin(query.life_time*180)*5",
-						"16+math.sin(query.life_time*135)*-10",
+						0,
+						16,
 						0
 					]
 				},
@@ -828,14 +823,14 @@
 						},
 						"3.5": {
 							"post": [
-								-15,
+								0,
 								0,
 								0
 							],
 							"lerp_mode": "catmullrom"
 						},
 						"4.0": [
-							15,
+							0,
 							0,
 							0
 						]
@@ -844,7 +839,7 @@
 						"0.0": {
 							"post": [
 								0,
-								16.5,
+								16,
 								0
 							],
 							"lerp_mode": "catmullrom"
@@ -892,14 +887,14 @@
 						"3.5": {
 							"post": [
 								0,
-								16.5,
+								16,
 								0
 							],
 							"lerp_mode": "catmullrom"
 						},
 						"4.0": [
 							0,
-							16.5,
+							16,
 							0
 						]
 					}

@@ -1,12 +1,10 @@
 import { world, system, MolangVariableMap, EntityDamageCause } from "@minecraft/server";
 
- /** @param {import("@minecraft/server").Vector3} from @param {import("@minecraft/server").Vector3} to @returns {Number} */
 function distance(from, to) {
     const dx = ((from.x || 0) - (to.x || 0)), dy = ((from.y || 0) - (to.y || 0)), dz = ((from.z || 0) - (to.z || 0));
     return Math.sqrt(dx*dx + dy*dy + dz*dz);
 }
 
-/** @param {import("@minecraft/server").Vector3} from @param {import("@minecraft/server").Vector3} to @returns {import("@minecraft/server").Vector3} */
 function getDirection3D(from, to) {
     const dx = ((to.x || 0) - (from.x || 0)), dy = ((to.y || 0) - (from.y || 0)), dz = ((to.z || 0) - (from.z || 0));
     const distance = Math.sqrt(dx*dx + dy*dy + dz*dz) || 1;
@@ -17,7 +15,6 @@ function getDirection3D(from, to) {
     };
 }
 
-/** @type {WeakMap<import('@minecraft/server').Entity, import('@minecraft/server').Entity>} */
 const EntityTargetMap = new WeakMap();
 
 const targetIdsObjectiveId = 'sert:target_ids';
@@ -48,7 +45,6 @@ system.afterEvents.scriptEventReceive.subscribe(data => {
     EntityTargetMap.set(entity, target);
 });
 
-/** @param {import('@minecraft/server').Vector3} location @param {import('@minecraft/server').Entity} target */
 function castLaserBeamParticles(location, target) {
     const velocity = target.getVelocity(); const targetLocation = { ...target.location, y: (target.location.y+target.getHeadLocation().y)/2 };
     const newTargetLocation = { x: targetLocation.x+velocity.x, y: targetLocation.y+velocity.y, z: targetLocation.z+velocity.z };

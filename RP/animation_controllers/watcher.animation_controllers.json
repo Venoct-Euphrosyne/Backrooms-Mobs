@@ -10,13 +10,13 @@
 					],
 					"transitions": [
 						{
-							"hovering_no_target": "query.ground_speed>1&&!query.has_target"
-						},
-						{
-							"hovering_on_target": "query.ground_speed>1&&query.has_target"
-						},
-						{
 							"shrieking": "query.variant==1&&query.has_target"
+						},
+						{
+							"hovering_on_target": "query.has_target"
+						},
+						{
+							"hovering_no_target": "query.ground_speed>1"
 						}
 					],
 					"blend_transition": 0.15,
@@ -27,6 +27,12 @@
 						"hover_no_target"
 					],
 					"transitions": [
+						{
+							"shrieking": "query.variant==1&&query.has_target"
+						},
+						{
+							"hovering_on_target": "query.has_target"
+						},
 						{
 							"idle_floating": "query.ground_speed<0.5"
 						}
@@ -40,7 +46,13 @@
 					],
 					"transitions": [
 						{
-							"idle_floating": "query.ground_speed<0.5"
+							"shrieking": "query.variant==1&&query.has_target"
+						},
+						{
+							"idle_floating": "!query.has_target&&query.ground_speed<0.5"
+						},
+						{
+							"hovering_no_target": "!query.has_target&&query.ground_speed>=0.5"
 						}
 					],
 					"blend_transition": 0.15,
@@ -52,7 +64,10 @@
 					],
 					"transitions": [
 						{
-							"hovering_on_target": "query.all_animations_finished"
+							"hovering_on_target": "query.all_animations_finished&&query.has_target"
+						},
+						{
+							"idle_floating": "query.all_animations_finished&&!query.has_target"
 						}
 					],
 					"blend_transition": 0.15,
