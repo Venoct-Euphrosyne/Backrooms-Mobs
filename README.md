@@ -9,29 +9,37 @@ Sound effects are typically taken from voicemod.net textures/models are inspirat
 
 Current Mobs:
 
-#?? Bacteria 
+#?? Bacteria 1.0.0
 
-#3 Smiler 
+#3 Smiler 1.0.0
 
 #4 Deathmoth - 1.0.1
 
-#5 Clump 
+#5 Clump 1.0.0
+
+#6 Duller - 2.0.0
 
 #8 Hound - 1.0.8
 
 #10 Skin Stealer - 1.0.4
 
-#12 Dunk - 1.0.7
+#12 Dunks - 1.0.7
+
+#15 Wretch - 2.0.0
 
 #16 Nguithr'xurh - 1.0.8
 
-#38 Humanoid (Male and Female, 2 entities)
+#29 Blub Cats - 2.0.0
+
+#38 Humanoid (Male and Female, 2 entities) 1.0.0
 
 #67 Partygoer - 1.0.1
 
 #68 Partypooper - 1.0.4
 
-#96 The Neighborhood Watch, Strider, Watcher, and Swimmer - 1.0.7
+#96 The Neighborhood Watch - 1.0.7
+
+#121 The Bone Thieves - 2.0.0
 
 Sounds are in discussion for all mobs, but until I get a sound artist nothing will happen. 
 
