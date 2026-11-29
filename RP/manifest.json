@@ -4,7 +4,7 @@
 		"description": "Backrooms Mobs RP 2.0.0 Mob Update",
 		"name": "Backrooms Mobs RP 2.0.0 Mob Update",
 		"uuid": "97112575-e81a-4897-b744-a3dab862a76e",
-		"version": [2, 0, 0],
+		"version": [2, 0, 1],
 		"min_engine_version": [1, 21, 50]
 	},
 	"modules": [
