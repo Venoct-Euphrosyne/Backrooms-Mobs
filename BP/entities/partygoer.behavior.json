@@ -243,7 +243,7 @@
 										"weight": 10,
 										"randomize": [
 											{
-												"weight": 10,
+												"weight": 80,
 												"add": {
 													"component_groups": [
 														"ve:neutral_state",

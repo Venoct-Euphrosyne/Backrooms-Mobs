@@ -6,8 +6,38 @@
 			"is_spawnable": true,
 			"is_summonable": true
 		},
-		"component_groups": {},
+		"component_groups": {
+			"ve:bacteria_start_screaming": {
+				"minecraft:variant": {
+					"value": 1
+				}
+			},
+			"ve:bacteria_stop_screaming": {
+				"minecraft:variant": {
+					"value": 0
+				}
+			}
+		},
 		"components": {
+			"minecraft:on_target_acquired": {
+				"event": "ve:bacteria_start_screaming",
+				"target": "self"
+			},
+			"minecraft:on_target_escape": {
+				"event": "ve:bacteria_stop_screaming",
+				"target": "self"
+			},
+			"minecraft:behavior.melee_attack": {
+				"priority": 1,
+				"attack_once": false,
+				"cooldown_time": 1.5,
+				"track_target": true,
+				"speed_multiplier": 1.125,
+				"can_spread_on_fire": true,
+				"on_kill": {
+					"event": "ve:bacteria_stop_screaming"
+				}
+			},
 			"minecraft:is_hidden_when_invisible": {},
 			"minecraft:experience_reward": {
 				"on_death": "query.last_hit_by_player?5:0"
@@ -70,14 +100,6 @@
 						"damage_per_tick": 4
 					}
 				]
-			},
-			"minecraft:behavior.melee_attack": {
-				"priority": 0,
-				"attack_once": false,
-				"cooldown_time": 1.5,
-				"track_target": true,
-				"speed_multiplier": 1.125,
-				"can_spread_on_fire": true
 			},
 			"minecraft:behavior.nearest_attackable_target": {
 				"priority": 1,
@@ -148,8 +170,58 @@
 					"max_dropped_ticks": 10,
 					"use_motion_prediction_hints": true
 				}
-			}
+			},
+      "minecraft:behavior.avoid_block": {
+        "priority": 0,
+        "tick_interval": 5,
+        "search_range": 10,
+        "search_height": 4,
+        "walk_speed_modifier": 1,
+        "sprint_speed_modifier": 1,
+        "target_selection_method": "nearest",
+        "target_blocks": [
+          "ve:level_0_wall_art_left_arrow_0",
+          "ve:level_0_wall_art_right_arrow_1"
+        ]
+      }
 		},
-		"events": {}
+		"events": {
+			"ve:bacteria_start_screaming": {
+				"add": {
+					"component_groups": [
+						"ve:bacteria_start_screaming"
+					]
+				},
+				"remove": {
+					"component_groups": [
+						"ve:bacteria_stop_screaming"
+					]
+				}
+			},
+			"ve:bacteria_stop_screaming": {
+				"add": {
+					"component_groups": [
+						"ve:bacteria_stop_screaming"
+					]
+				},
+				"remove": {
+					"component_groups": [
+						"ve:bacteria_start_screaming"
+					]
+				}
+			},
+      "minecraft:entity_spawned": {
+				"add": {
+					"component_groups": [
+						"ve:bacteria_stop_screaming"
+					]
+				},
+				"remove": {
+					"component_groups": [
+						"ve:bacteria_start_screaming"
+					]
+				}
+			}
+		}
 	}
 }
