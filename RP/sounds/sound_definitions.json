@@ -4,18 +4,45 @@
 		"smiler.scream": {
 			"category": "hostile",
 			"sounds": [
-				"sounds/smiler_sound_effects/smiler_scream"
+				"sounds/smiler/scream"
 			]
 		},
 		"strider.step": {
-			"category": "neutral",
+			"category": "hostile",
 			"sounds": [
-				"sounds/strider_sound_effects/strider_step_0",
-				"sounds/strider_sound_effects/strider_step_1",
-				"sounds/strider_sound_effects/strider_step_2",
-				"sounds/strider_sound_effects/strider_step_3",
-				"sounds/strider_sound_effects/strider_step_4"
+				"sounds/strider/step0",
+				"sounds/strider/step1",
+				"sounds/strider/step2",
+				"sounds/strider/step3",
+				"sounds/strider/step4"
 			]
-		}
+		},
+    "bacteria.ambient": {
+      "category": "hostile",
+      "sounds": [
+				"sounds/bacteria/ambient1",
+				"sounds/bacteria/ambient2",
+				"sounds/bacteria/ambient3",
+				"sounds/bacteria/ambient4",
+        "sounds/bacteria/ambient5"
+			],
+      "subtitle" : "subtitles.entity.bacteria.ambient"
+    },
+    "bacteria.chase": {
+      "category": "hostile",
+      "sounds": [
+        "sounds/bacteria/chase"
+      ],
+      "subtitle" : "subtitles.entity.bacteria.chase"
+    },
+    "bacteria.step": {
+      "category": "hostile",
+      "sounds": [
+				"sounds/bacteria/step1",
+				"sounds/bacteria/step2",
+				"sounds/bacteria/step3"
+			],
+      "subtitle" : "subtitles.entity.bacteria.step"
+    }
 	}
 }
