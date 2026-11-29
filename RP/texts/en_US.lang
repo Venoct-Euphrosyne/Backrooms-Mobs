@@ -59,3 +59,8 @@ entity.ve:duller.name=Duller
 item.spawn_egg.entity.ve:duller.name=Duller Spawn Egg
 
 item.ve:red_balloon=Red Balloon
+
+
+subtitles.entity.bacteria.ambient=Bacteria Screams
+subtitles.entity.bacteria.step=Bacteria Steps
+subtitles.entity.bacteria.chase=Bacteria is chasing you
