@@ -31,6 +31,9 @@
 						},
 						{
 							"walk": "variable.is_walking"
+						},
+						{
+							"chase": "variable.is_walking && query.variant == 1"
 						}
 					],
 					"transitions": [
