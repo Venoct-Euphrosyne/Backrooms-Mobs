@@ -1,11 +1,11 @@
 {
 	"format_version": 2,
 	"header": {
-		"description": "Backrooms Mobs BP 2.0.0 Mob Update",
-		"name": "Backrooms Mobs BP 2.0.0 Mob Update",
+		"description": "Backrooms Mobs BP 2.0.2 Mob Update",
+		"name": "Backrooms Mobs BP 2.0.2 Mob Update",
 		"uuid": "1276f0ab-01dc-424f-a0c4-01030f49359e",
 		"version": [
-			2, 0, 1
+			2, 0, 2
 		],
 		"min_engine_version": [
 			1,
@@ -15,11 +15,11 @@
 	},
 	"modules": [
 		{
-			"description": "Backrooms Mobs BP 2.0.0 Mob Update",
+			"description": "Backrooms Mobs BP 2.0.2 Mob Update",
 			"type": "data",
 			"uuid": "1f8c7473-97fa-435f-94a2-ee9e96a24787",
 			"version": [
-				2, 0, 0
+				2, 0, 2
 			]
 		},
 		{
