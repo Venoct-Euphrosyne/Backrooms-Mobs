@@ -15,14 +15,14 @@
 				"turquoise": "textures/entities/humanoid_textures/humanoid_turquoise",
 				"orange": "textures/entities/humanoid_textures/humanoid_orange",
 				"gray": "textures/entities/humanoid_textures/humanoid_gray",
-				"static_frame_0": "textures/entities/humanoid_textures/humanoid_static_frames/humanoid_static_frame_0",
-				"static_frame_1": "textures/entities/humanoid_textures/humanoid_static_frames/humanoid_static_frame_1",
-				"static_frame_2": "textures/entities/humanoid_textures/humanoid_static_frames/humanoid_static_frame_2",
-				"static_frame_3": "textures/entities/humanoid_textures/humanoid_static_frames/humanoid_static_frame_3",
-				"static_frame_4": "textures/entities/humanoid_textures/humanoid_static_frames/humanoid_static_frame_4",
-				"static_frame_5": "textures/entities/humanoid_textures/humanoid_static_frames/humanoid_static_frame_5",
-				"static_frame_6": "textures/entities/humanoid_textures/humanoid_static_frames/humanoid_static_frame_6",
-				"static_frame_7": "textures/entities/humanoid_textures/humanoid_static_frames/humanoid_static_frame_7"
+				"static_frame_0": "textures/entities/humanoid_textures/humanoid_static_frame_0",
+"static_frame_1": "textures/entities/humanoid_textures/humanoid_static_frame_1",
+"static_frame_2": "textures/entities/humanoid_textures/humanoid_static_frame_2",
+"static_frame_3": "textures/entities/humanoid_textures/humanoid_static_frame_3",
+"static_frame_4": "textures/entities/humanoid_textures/humanoid_static_frame_4",
+"static_frame_5": "textures/entities/humanoid_textures/humanoid_static_frame_5",
+"static_frame_6": "textures/entities/humanoid_textures/humanoid_static_frame_6",
+"static_frame_7": "textures/entities/humanoid_textures/humanoid_static_frame_7"
 			},
 			"geometry": {
 				"default": "geometry.humanoid_female"
